@@ -35,6 +35,7 @@
 ## [第三次作业](https://github.com/rosickey/cad-homework-2026/tree/main/assignments/HW03)
 
 > [HW03成绩](https://github.com/rosickey/cad-homework-2026/tree/main/grades/HW03-grades.md)
+> [HW04成绩](https://github.com/rosickey/cad-homework-2026/tree/main/grades/HW04-grades.md)
 
 ## 一、Windows 准备工作
 
