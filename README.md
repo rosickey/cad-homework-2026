@@ -31,11 +31,15 @@
 
 > [HW02成绩](https://github.com/rosickey/cad-homework-2026/tree/main/grades/HW02-grades.md)
 
-
 ## [第三次作业](https://github.com/rosickey/cad-homework-2026/tree/main/assignments/HW03)
 
 > [HW03成绩](https://github.com/rosickey/cad-homework-2026/tree/main/grades/HW03-grades.md)
+
+## [第四次作业](https://github.com/rosickey/cad-homework-2026/tree/main/assignments/HW04)
+
 > [HW04成绩](https://github.com/rosickey/cad-homework-2026/tree/main/grades/HW04-grades.md)
+
+- 前四次作业15周周五前截止提交
 
 ## 一、Windows 准备工作
 
