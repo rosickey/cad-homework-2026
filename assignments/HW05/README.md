@@ -6,9 +6,8 @@ a)请每位同学独立使用 **Proteus或嘉立创等任何工具**，完成自
 
 b)嘉立创在线浏览并修改 [555+CD4017 PCB文件](https://oshwhub.com/nhkjxy/NE555_CD4017_Random_Roulette?jspm=hub.ss.lb.gc21&jlc_vid=FFhaV1cHQlJdBQYFQlcKAgBXFQNXUlRVQFlfV1UDE1kxVlNfQVheX1BSQFlcUjsOAxUeFF5JWAIASQYPGQZABAsLWD4GExAWBFtBSAsVHxYGEgZIFA4DWA4LSgkbBUocDg%3D%3D)，导出为 PDF，提交为作业。(13班/14班)
 
-** a、b作业二选一提交作业，作业截止时间为13：00。
-
-** 提交作业基础分8分，提交作业分数[15,8]按各班级人员提交先后依次递减。
+> ** a、b作业二选一提交作业，作业截止时间为13：00。
+> ** 提交作业基础分8分，提交作业分数[15,8]按各班级人员提交先后依次递减。
 
 ### 2. 绘制要求
 
