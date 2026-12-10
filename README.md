@@ -39,7 +39,10 @@
 
 > [HW04成绩](https://github.com/rosickey/cad-homework-2026/tree/main/grades/HW04-grades.md)
 
-- 前四次作业15周周五前截止提交
+- 前四次作业15周周五前（周四晚24点）截止提交
+
+## [第五次作业](https://github.com/rosickey/cad-homework-2026/tree/main/assignments/HW05)
+
 
 ## 一、Windows 准备工作
 
