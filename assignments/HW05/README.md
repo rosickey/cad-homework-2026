@@ -2,11 +2,14 @@
 
 ### 1. 作业任务
 
-a)请每位同学独立使用 **Proteus或嘉立创等任何工具**，完成自己电子课设B原理图的PCB板图，导出为 PDF，提交为作业。(13班/14班)
+a)请每位同学独立使用 **Proteus或嘉立创等任何工具**，完成自己电子课设B原理图的PCB板图，导出为 PDF，提交为作业。(11班/12班/13班/14班)
+
+b)嘉立创在线浏览并修改 [555+CD4017 PCB文件](https://oshwhub.com/LCEDA_Electronic-production/02_adjustable_digital_water_lamp?jspm=hub.ss.lb.gc27&jlc_vid=FFhaV1cHQlJdBQYFQlcKAgBXFQNXUlRVQFlfV1UDE1kxVlNfQFBZU1ZTTlRZUjtWKAkaExQVTU5BCBcOAAkbBUoFGAxRDQlbHxQMSQMF)，导出为 PDF，提交为作业。(11班/12班)
 
 b)嘉立创在线浏览并修改 [555+CD4017 PCB文件](https://oshwhub.com/nhkjxy/NE555_CD4017_Random_Roulette?jspm=hub.ss.lb.gc21&jlc_vid=FFhaV1cHQlJdBQYFQlcKAgBXFQNXUlRVQFlfV1UDE1kxVlNfQVheX1BSQFlcUjsOAxUeFF5JWAIASQYPGQZABAsLWD4GExAWBFtBSAsVHxYGEgZIFA4DWA4LSgkbBUocDg%3D%3D)，导出为 PDF，提交为作业。(13班/14班)
 
-> **a、b作业二选一提交，提交截止时间为13：00。**
+
+> **a、b作业二选一提交，提交截止时间为17：00。**
 
 > **提交作业基础分8分，提交作业分数[15,8]按各班级人员提交先后依次递减。**
 
