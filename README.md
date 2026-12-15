@@ -43,6 +43,9 @@
 
 ## [第五次作业](https://github.com/rosickey/cad-homework-2026/tree/main/assignments/HW05)
 
+> [HW05成绩](https://github.com/rosickey/cad-homework-2026/tree/main/grades/HW05-grades.md)
+
+- HW05没有成绩的同学，16周周五上午10点-12点时间段内，自行到G309补考。
 
 ## 一、Windows 准备工作
 
