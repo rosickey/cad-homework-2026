@@ -8,6 +8,8 @@ b)嘉立创在线浏览并修改 [555+CD4017 PCB文件](https://oshwhub.com/LCED
 
 b)嘉立创在线浏览并修改 [555+CD4017 PCB文件](https://oshwhub.com/nhkjxy/NE555_CD4017_Random_Roulette?jspm=hub.ss.lb.gc21&jlc_vid=FFhaV1cHQlJdBQYFQlcKAgBXFQNXUlRVQFlfV1UDE1kxVlNfQVheX1BSQFlcUjsOAxUeFF5JWAIASQYPGQZABAsLWD4GExAWBFtBSAsVHxYGEgZIFA4DWA4LSgkbBUocDg%3D%3D)，导出为 PDF，提交为作业。(13班/14班)
 
+b)嘉立创在线浏览并修改 [555+CD4017 PCB文件](https://oshwhub.com/xcmbe/liu-shui-deng-ban?jspm=hub.ss.lb.gc5&jlc_vid=FFhaV1cHQlJdBQYFQlcKAgBXFQNXUlRVQFlfV1UDE1kxVlNfQFRbUldVQlVcVTsOAxUeFF5JWAYHEwwTFU8NCAlJKAkaExQVTU5BCBcOAAkbBUoFGAxRDQlbHxQMSQMF)，导出为 PDF，提交为作业。(补考)
+
 
 > **a、b作业二选一提交，提交截止时间为17：00。**
 
